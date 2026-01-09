@@ -1,0 +1,30 @@
+form{
+    margin: 50px;
+    padding: 50px;
+    text-align: center;
+    background-color: rgb(211, 222, 218);
+
+}
+legend{
+    text-align: center;
+    background-color: rgb(23, 0, 0);
+}
+table{
+    margin-left: 360px;
+}
+input{
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+    
+}
+button{
+    padding: 10px;
+    background-color: rgb(85, 54, 71);
+    border-radius:  5px;
+    font-size: larger;
+}
+textarea{
+    border-radius: 10px;
+    
+}

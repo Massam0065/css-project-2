@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: bisque;
+
+}
+
+p {
+    margin: 20px;
+}
+
+
+ul,
+li {
+    background-color: rgb(102, 117, 1);
+    text-align: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+li {
+    display: inline;
+    list-style-type: none;
+    text-align: center;
+    justify-content: space-between;
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(13, 218, 88);
+    font-size: 20px;
+
+}
+input{
+    margin-left: 200px;
+    padding: 15px;
+    border-radius: 5px;
+    border-style: none;
+}
+
+b {
+    color: rgb(142, 50, 33);
+}
+
+.intro {
+    max-width: 500px;
+    margin-left: 70px;
+}
+
+.hire {
+    background-color: darkorange;
+    color: white;
+    padding: 10px;
+    border: 1px solid black;
+    border: none;
+    border-radius: 5px;
+}
+
+.projects {
+    color: chocolate;
+
+    margin-left: 10px;
+    padding: 10px;
+    border: 1px solid darkorange;
+    border-radius: 5px;
+}
+
+.paragraph {
+    color: darkblue;
+    font-size: large;
+}
+
+button {
+    margin: 20px;
+}
+
+/* .pic img{
+    width: 450px;
+    height: 300px;} */
+.hero-section {
+    display: flex;
+    /* align-items: center; */
+    gap: 250px;
+    /* box-sizing: border-box; */
+}
+
+.tags a,
+img {
+    display: inline-flex;
+    margin-left: 50px;
+    color: rgb(75, 72, 49);
+
+}
+
+a:hover {
+    color: burlywood;
+}
+
+@media screen and (max-width: 600px) {
+    ul li {
+        display: block;
+        font-size: 20px;
+        padding: 20px;
+    }
+    .hero-section{
+        display: block;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    
+    }
+    
+    .intro{
+        margin-top: 15px;
+    }
+
+
+
+

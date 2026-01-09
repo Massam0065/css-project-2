@@ -1,0 +1,70 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+body{
+    background-color: aquamarine;
+}
+ul,
+li {
+    background-color: rgb(102, 117, 1);
+    text-align: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+li {
+    display: inline;
+    list-style-type: none;
+    text-align: center;
+    justify-content: space-between;
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(13, 218, 88);
+    font-size: 20px;
+
+}
+a:hover {
+    color: burlywood;
+}
+input{
+    padding: 15px;
+    border-radius: 5px;
+    border-style: none;
+}
+
+.hero{
+    display: flex;
+    margin: 50px;
+    padding: 50px;
+    gap: 50px;
+}
+.about{
+    margin-top: 20px;
+    gap: 20px;
+}
+@media screen and (max-width:600px) {
+    ul li {
+        display: block;
+        font-size: 20px;
+        padding: 20px;
+        margin-left: 20px;
+    }
+    .hero{
+        flex-direction: column;
+    }
+    .about{
+        background-color: aqua;
+    }
+    
+}
+.container{
+    background-color: blue;
+    display: block;
+    
+
+}
